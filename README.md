@@ -27,7 +27,7 @@ An AI-powered platform that helps students learn from their own study materials 
 
 ### 📫 Connect With Me
 - GitHub: [@bhoomi-rajput](https://github.com/bhoomi-rajput)
-- LinkedIn: Add your LinkedIn profile URL here.
+- LinkedIn:(https://www.linkedin.com/in/bhoomi-rajput-5986a9301?utm_source=share_via&utm_content=profile&utm_medium=member_android)
 - Email: rajputbhoomi001@gmail.com
 
 ---
