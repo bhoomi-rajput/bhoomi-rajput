@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Bhoomi Rajput! 👋
 
-<!--
-**bhoomi-rajput/bhoomi-rajput** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Student at J.C. Bose University of Science & Technology, YMCA, Faridabad.
 
-Here are some ideas to get you started:
+💻 Aspiring Data Analyst passionate about technology, data and AI-powered applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🔭 Worked on **EduSync AI**, an AI-powered syllabus-aligned learning platform.
+- 📊 Interested in Data Analytics, Data Science and Artificial Intelligence.
+- 🌱 Currently strengthening my skills in Python, SQL and Power BI.
+- 🤝 Open to learning opportunities, collaborations and internships.
+
+### 🛠️ Technical Skills
+- **Programming:** Python, SQL
+- **Database:** PostgreSQL, DBMS
+- **Data Analytics:** Excel, Power BI
+- **Frontend:** React.js, Vite
+- **Other:** REST APIs, JSON, OOPs, DSA
+
+### 📌 Featured Project
+
+**EduSync AI – AI-Powered Syllabus-Aligned Learning Platform**
+
+An AI-powered platform that helps students learn from their own study materials through AI-based question answering, quizzes and generated video lectures.
+
+🔗 [View Project on GitHub](https://github.com/bhoomi-rajput/EduSync-AI-Project)
+
+### 📫 Connect With Me
+- GitHub: [@bhoomi-rajput](https://github.com/bhoomi-rajput)
+- LinkedIn: Add your LinkedIn profile URL here.
+- Email: rajputbhoomi001@gmail.com
+
+---
+⭐ *Always learning, building and growing!*
